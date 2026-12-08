@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img" aria-labelledby="title desc">
+  <title id="title">Network traffic and SOC alert triage</title>
+  <desc id="desc">Illustrative diagram showing traffic sent from a source endpoint to several ports on a destination endpoint, observed return traffic, and network records reviewed in a SIEM.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#385b78"/>
+    </marker>
+  </defs>
+  <rect width="800" height="440" rx="20" fill="#f1f5f9"/>
+  <g font-family="system-ui, sans-serif" fill="#10283d">
+    <text x="36" y="48" font-size="25" font-weight="700">Network traffic and SOC alert triage</text>
+    <text x="36" y="74" font-size="15" fill="#385b78">Illustrative view of the guided investigation</text>
+    <g fill="#fff" stroke="#9bb3c7">
+      <rect x="36" y="115" width="205" height="122" rx="12"/>
+      <rect x="559" y="115" width="205" height="122" rx="12"/>
+      <rect x="272" y="286" width="256" height="49" rx="10"/>
+      <rect x="272" y="370" width="256" height="49" rx="10"/>
+    </g>
+    <g text-anchor="middle" font-size="17" font-weight="600">
+      <text x="138" y="181">Source endpoint</text>
+      <text x="662" y="181">Destination endpoint</text>
+      <text x="400" y="317">Network traffic records</text>
+      <text x="400" y="401">SIEM and analyst review</text>
+    </g>
+    <g stroke="#385b78" stroke-width="2" fill="none">
+      <path d="M 251 158 H 549" marker-end="url(#arrow)"/>
+      <path d="M 549 204 H 251" marker-end="url(#arrow)"/>
+      <path d="M 400 235 V 276" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+      <path d="M 400 344 V 360" marker-end="url(#arrow)"/>
+    </g>
+    <g text-anchor="middle" font-size="15" fill="#385b78">
+      <text x="400" y="146">Traffic to multiple ports</text>
+      <text x="400" y="193">Observed return traffic</text>
+    </g>
+  </g>
+</svg>
